@@ -1,0 +1,4 @@
+com\example\model\Person.class
+com\example\model\Producto.class
+com\example\resource\ProductoResource.class
+com\example\resource\PersonResource.class

@@ -1,0 +1,13 @@
+quarkus:
+  datasource:
+    db-kind: mysql
+    username: root
+    password: Kevin2023
+    reactive:
+      url: mysql://localhost:3306/demo_reactive
+
+  hibernate-orm:
+    database:
+      generation: update
+    log:
+      sql: true
